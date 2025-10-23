@@ -1,0 +1,121 @@
+id,manufacturer,model,body_type,fuel_type,transmission,color,release_year,is_suv,has_turbo,engine_size_l,horsepower_hp,torque_nm,weight_kg,length_mm,width_mm,height_mm,wheelbase_mm,doors,seats,co2_g_per_km,price_usd
+1,Iran Khodro,Peugeot Pars,suv,electric,automatic,black,2018,True,False,0.0,161.0,392.0,1781.0,4121,1666,1632,2625,4,5,,15222.2
+2,Pars Khodro,Brilliance H320,hatchback,gasoline,automatic,gray,2008,False,False,1.76,111.0,178.0,1156.0,3921,1722,1412,2573,4,5,203.0,4523.01
+3,Kerman Motor,JAC J4,suv,gasoline,manual,red,2011,True,False,2.14,152.0,236.0,1546.0,4630,1803,1659,2821,4,5,182.0,6855.14
+4,Bahman,Dignity,suv,gasoline,,blue,2017,True,False,2.65,162.0,216.0,1302.0,4693,1829,1669,2597,4,5,191.0,10309.83
+5,Modiran (MVM/Chery),Tiggo 7,suv,gasoline,automatic,green,2006,True,False,2.29,185.0,253.0,1502.0,4689,1653,1591,2612,4,5,130.0,10893.81
+6,Modiran (MVM/Chery),MVM 315,hatchback,hybrid,manual,gray,2022,False,False,1.79,80.0,156.0,1176.0,4138,1743,1518,2499,4,5,115.0,8199.84
+7,Modiran (MVM/Chery),Tiggo 7,suv,gasoline,automatic,red,2020,True,False,1.75,137.0,270.0,1476.0,4702,1736,1634,2700,4,5,147.0,9745.11
+8,Iran Khodro,Dena,suv,gasoline,manual,gray,2011,True,False,2.05,129.0,269.0,1366.0,4553,1808,1660,2703,4,5,101.0,7382.62
+9,Iran Khodro,Dena,sedan,gasoline,manual,blue,2015,False,False,1.34,96.0,142.0,1310.0,4337,1707,1578,2555,4,5,127.0,5630.44
+10,Pars Khodro,Brilliance H230,suv,electric,manual,white,2023,True,False,0.0,228.0,253.0,1681.0,4602,1722,1490,2656,4,5,,16334.68
+11,SAIPA,Pride 131,sedan,gasoline,manual,beige,2011,False,False,2.1,120.0,141.0,1277.0,4540,1812,1550,2605,5,5,128.0,4714.67
+12,Iran Khodro,405 SLX,pickup,hybrid,manual,red,2012,True,True,2.04,130.0,303.0,1480.0,4226,1689,1648,2717,5,6,125.0,10174.01
+13,Modiran (MVM/Chery),Tiggo 7,hatchback,gasoline,manual,blue,2012,False,False,1.17,115.0,130.0,1050.0,3958,1692,1534,2529,4,5,143.0,3366.98
+14,Iran Khodro,Dena Plus,pickup,gasoline,manual,beige,2016,True,False,2.18,218.0,255.0,1627.0,4440,1675,1533,2592,5,5,128.0,12538.23
+15,SAIPA,Tiba,suv,gasoline,manual,green,2012,True,True,2.57,177.0,244.0,1443.0,4406,1806,1579,2552,3,5,166.0,12102.34
+16,Pars Khodro,Brilliance H320,crossover,hybrid,manual,gray,2024,True,False,1.76,155.0,270.0,1452.0,4318,1827,1614,2708,4,5,218.0,10637.76
+17,Bahman,FidiliTY,pickup,gasoline,manual,black,2023,True,False,2.89,160.0,235.0,1713.0,4306,1698,1678,2618,4,5,209.0,11737.86
+18,Bahman,Dignity,hatchback,hybrid,manual,white,2025,False,False,1.62,129.0,109.0,1149.0,3924,1627,1417,2500,5,4,143.0,10728.65
+19,Kerman Motor,JAC J4,crossover,gasoline,manual,beige,2005,True,False,1.7,165.0,219.0,1551.0,4369,1701,1562,2617,4,5,168.0,7085.43
+20,Pars Khodro,Brilliance H330,pickup,gasoline,automatic,gray,2021,True,True,3.21,221.0,216.0,1398.0,4228,1723,1648,2746,4,5,154.0,10882.87
+21,Iran Khodro,Dena Plus,hatchback,electric,manual,silver,2021,False,False,0.0,119.0,179.0,1198.0,3786,1612,1598,2443,3,6,,15571.8
+22,SAIPA,Quik,hatchback,gasoline,automatic,black,2019,False,False,1.37,103.0,159.0,1307.0,3902,1685,1517,2546,4,5,152.0,
+23,Bahman,FidiliTY,pickup,hybrid,automatic,green,2024,True,False,2.09,,,1612.0,4773,1782,1652,2654,4,5,157.0,14649.54
+24,Kerman Motor,JAC S3,crossover,gasoline,manual,black,2017,True,False,2.43,179.0,214.0,1236.0,4178,1833,1601,2634,3,5,121.0,11204.83
+25,Bahman,Dignity,hatchback,gasoline,manual,silver,2011,False,False,1.51,115.0,151.0,1065.0,4034,1685,1479,2608,2,5,170.0,5903.07
+26,Bahman,FidiliTY,pickup,gasoline,manual,beige,2018,True,True,2.05,112.0,263.0,1761.0,4213,1839,1590,2645,3,5,180.0,11089.97
+27,Pars Khodro,Brilliance H230,hatchback,gasoline,automatic,red,2020,False,False,1.95,134.0,161.0,1309.0,4116,1750,1452,2524,4,5,187.0,7376.84
+28,Iran Khodro,Peugeot 206,suv,gasoline,manual,red,2011,True,False,2.12,200.0,280.0,1778.0,4711,1644,1614,2556,4,6,136.0,10391.3
+29,Kerman Motor,JAC S3,sedan,gasoline,manual,blue,2009,False,False,1.45,126.0,136.0,1149.0,4556,1799,1537,2420,4,5,217.0,6035.14
+30,Pars Khodro,Brilliance H330,hatchback,gasoline,automatic,gray,2011,False,True,1.19,,165.0,910.0,4271,1722,1521,2486,4,5,168.0,6966.32
+31,Bahman,Dignity,hatchback,gasoline,automatic,white,2025,False,False,1.65,93.0,146.0,1082.0,4108,1760,1406,2512,5,5,167.0,8032.42
+32,Bahman,FidiliTY,sedan,hybrid,manual,red,2025,False,False,1.91,132.0,228.0,1447.0,4652,1763,1640,2566,3,6,164.0,10032.35
+33,SAIPA,Pride 131,suv,gasoline,automatic,blue,2006,True,False,2.72,117.0,200.0,1162.0,4375,1805,1667,2672,3,4,143.0,6820.53
+34,SAIPA,Tiba,pickup,gasoline,manual,beige,2013,True,False,2.38,186.0,256.0,1587.0,4600,1812,1557,2636,4,5,178.0,9000.69
+35,Kerman Motor,JAC S5,hatchback,gasoline,manual,white,2014,False,False,1.55,108.0,171.0,861.0,3856,1611,1350,2479,4,5,198.0,6592.99
+36,Pars Khodro,Brilliance H330,suv,electric,manual,green,2025,True,False,0.0,196.0,426.0,1613.0,4366,1722,1487,2579,4,5,,
+37,Modiran (MVM/Chery),Tiggo 7,hatchback,gasoline,manual,white,2014,False,True,1.32,118.0,124.0,1157.0,4030,1590,1526,2484,4,5,175.0,6029.28
+38,Bahman,Dignity,sedan,hybrid,automatic,gray,2025,False,False,1.65,139.0,198.0,1521.0,4438,1641,1564,2557,5,5,172.0,11471.19
+39,SAIPA,Saina,crossover,electric,manual,silver,2018,True,False,0.0,230.0,283.0,1511.0,4615,1691,1607,2598,4,5,,12836.55
+40,Bahman,FidiliTY,crossover,gasoline,manual,gray,2019,True,False,1.18,112.0,,1306.0,4787,1827,1503,2624,4,5,182.0,9232.19
+41,Iran Khodro,Dena Plus,sedan,gasoline,automatic,blue,2016,False,False,1.62,148.0,138.0,1251.0,4968,1743,1586,2586,4,5,133.0,8319.29
+42,Pars Khodro,Brilliance H330,crossover,gasoline,manual,gray,2011,True,False,1.93,119.0,223.0,1513.0,4473,1730,1616,2578,5,4,90.0,6588.49
+43,Modiran (MVM/Chery),MVM 315,hatchback,gasoline,automatic,gray,2010,False,False,1.3,137.0,172.0,1014.0,3825,1550,1437,2665,4,5,105.0,7588.22
+44,Pars Khodro,Brilliance H230,hatchback,gasoline,manual,beige,2015,False,False,1.54,112.0,148.0,1195.0,4102,1740,1429,2574,5,5,207.0,5149.36
+45,Iran Khodro,Peugeot 207,pickup,gasoline,manual,gray,2010,True,False,2.12,207.0,232.0,,4579,1791,1761,2621,3,5,105.0,10068.1
+46,SAIPA,Tiba2,hatchback,gasoline,manual,red,2014,False,False,1.73,99.0,179.0,,3932,1599,1420,2535,4,5,167.0,5817.92
+47,Bahman,FidiliTY,crossover,hybrid,automatic,beige,2016,True,False,1.5,166.0,246.0,1478.0,4511,1771,1743,2594,4,5,116.0,10239.41
+48,Kerman Motor,JAC S3,crossover,hybrid,automatic,gray,2012,True,True,1.53,,233.0,1426.0,4247,1813,1639,2589,4,5,109.0,11055.36
+49,SAIPA,Tiba,pickup,gasoline,manual,blue,2008,True,True,2.17,173.0,214.0,1484.0,4230,1877,1732,2630,4,4,150.0,6834.68
+50,SAIPA,Tiba2,pickup,gasoline,manual,blue,2005,True,False,1.77,186.0,330.0,1238.0,4366,1789,1765,2552,4,6,115.0,5347.36
+51,Modiran (MVM/Chery),Tiggo 7,sedan,gasoline,manual,red,2007,False,False,1.59,114.0,193.0,1286.0,4181,1761,1465,2669,4,5,187.0,5343.1
+52,Pars Khodro,Brilliance H320,suv,gasoline,manual,beige,2006,True,False,2.38,114.0,,1264.0,4602,1656,1660,2585,3,5,139.0,6218.07
+53,Bahman,FidiliTY,hatchback,gasoline,manual,silver,2020,False,False,1.89,101.0,151.0,1132.0,3957,1728,1438,2495,5,5,216.0,3815.63
+54,SAIPA,Pride 111,crossover,gasoline,automatic,gray,2020,True,False,2.56,130.0,132.0,1303.0,4343,1737,1491,2641,4,4,232.0,11552.9
+55,SAIPA,Pride 131,crossover,hybrid,automatic,silver,2007,True,False,1.85,138.0,,1514.0,4054,1762,1549,2729,4,6,181.0,6999.39
+56,Pars Khodro,Brilliance H230,suv,hybrid,,blue,2006,True,False,2.33,,283.0,1752.0,4479,1635,1618,2578,4,5,103.0,5221.92
+57,Modiran (MVM/Chery),Arrizo 5,suv,gasoline,manual,green,2017,True,True,2.39,149.0,147.0,1591.0,4610,1713,1501,2717,4,6,174.0,10622.38
+58,Kerman Motor,JAC S3,crossover,gasoline,automatic,white,2014,True,False,1.75,160.0,222.0,1538.0,4296,1720,1542,2655,5,5,171.0,9221.44
+59,Modiran (MVM/Chery),MVM X22,suv,gasoline,automatic,green,2024,True,True,2.1,194.0,160.0,1301.0,4378,1584,1533,2577,4,5,124.0,13679.91
+60,Bahman,FidiliTY,sedan,hybrid,automatic,silver,2014,False,True,1.69,155.0,157.0,1169.0,4601,1717,1539,2579,4,5,153.0,10122.97
+61,Iran Khodro,405 SLX,pickup,gasoline,manual,black,2006,True,False,1.71,,277.0,1387.0,4325,1762,1722,2468,3,5,170.0,8109.87
+62,Iran Khodro,405 SLX,pickup,gasoline,automatic,black,2005,True,False,2.51,131.0,205.0,1531.0,4563,1814,1603,2672,4,5,103.0,7939.01
+63,Iran Khodro,Samand,sedan,gasoline,manual,green,2023,False,True,1.14,147.0,203.0,1097.0,4165,1736,1556,2706,4,5,160.0,8884.2
+64,SAIPA,Tiba,crossover,gasoline,manual,white,2016,True,False,1.71,115.0,272.0,1618.0,4627,1686,1648,2645,4,5,186.0,9161.66
+65,Iran Khodro,Runna,pickup,gasoline,manual,beige,2015,True,True,2.45,175.0,179.0,,4428,1668,1771,2788,5,5,160.0,12386.64
+66,Iran Khodro,Peugeot Pars,crossover,hybrid,,black,2024,True,False,1.86,118.0,235.0,1427.0,4139,1746,1574,2726,5,5,162.0,11937.68
+67,Bahman,FidiliTY,pickup,gasoline,manual,gray,2014,True,False,2.12,133.0,244.0,1316.0,4275,1811,1655,2507,4,5,196.0,9966.04
+68,Kerman Motor,JAC S3,sedan,gasoline,manual,green,2021,False,False,1.71,106.0,140.0,1302.0,4568,1807,1566,2571,3,5,153.0,8066.85
+69,Bahman,Dignity,hatchback,gasoline,automatic,blue,2016,False,False,1.48,115.0,137.0,1025.0,4097,1676,1485,2536,3,5,119.0,9853.77
+70,Pars Khodro,Brilliance H320,pickup,electric,automatic,white,2010,True,False,0.0,NA,352.0,1601.0,4524,1867,1379,2682,5,5,,10491.39
+71,Kerman Motor,JAC J4,sedan,gasoline,manual,green,2016,False,True,1.51,,161.0,1464.0,4831,1710,1614,2582,5,5,173.0,
+72,Pars Khodro,Brilliance H230,suv,hybrid,manual,beige,2025,True,False,3.47,200.0,244.0,1706.0,4470,1731,1702,2652,4,5,175.0,14647.07
+73,Pars Khodro,Brilliance H330,sedan,gasoline,manual,blue,2016,False,False,1.22,140.0,143.0,1034.0,4489,1735,1458,2638,3,5,158.0,6770.09
+74,Modiran (MVM/Chery),MVM X22,sedan,gasoline,manual,silver,2012,False,False,1.77,103.0,190.0,1259.0,4159,1612,1499,2565,4,5,193.0,5800.84
+75,Modiran (MVM/Chery),MVM X22,hatchback,gasoline,automatic,gray,2015,False,False,1.38,,123.0,1135.0,4237,1674,1350,2418,4,5,161.0,5928.32
+76,Modiran (MVM/Chery),Arrizo 5,crossover,gasoline,manual,red,2016,True,True,1.71,166.0,176.0,1221.0,4496,1643,1611,2607,4,6,232.0,9526.99
+77,Modiran (MVM/Chery),Arrizo 5,hatchback,electric,manual,red,2011,False,False,0.0,101.0,212.0,1068.0,3937,1724,1503,2483,5,5,,10420.05
+78,SAIPA,Pride 111,hatchback,gasoline,manual,silver,2008,False,False,1.71,137.0,,1062.0,3920,1707,1436,2510,5,5,152.0,6132.09
+79,Modiran (MVM/Chery),Arrizo 5,suv,gasoline,automatic,beige,2020,True,False,2.23,165.0,268.0,1660.0,4912,1795,1673,2558,4,5,167.0,12783.35
+80,Iran Khodro,Tara,hatchback,gasoline,manual,beige,2020,False,True,1.78,120.0,180.0,1135.0,3997,1720,1350,2543,2,4,177.0,9304.15
+81,Pars Khodro,Brilliance H230,hatchback,gasoline,manual,green,2008,False,False,1.37,96.0,184.0,1042.0,4386,1700,1494,2617,4,5,159.0,4191.61
+82,Iran Khodro,Dena Plus,hatchback,gasoline,manual,blue,2021,False,False,1.33,105.0,131.0,1211.0,4055,1683,1464,2533,4,5,199.0,6186.92
+83,Modiran (MVM/Chery),MVM X22,sedan,gasoline,manual,blue,2024,False,True,1.6,94.0,182.0,1320.0,4224,1744,1544,2606,4,4,149.0,9252.16
+84,Kerman Motor,JAC S3,pickup,hybrid,automatic,gray,2015,True,True,2.01,201.0,340.0,1862.0,4839,1761,1652,2711,4,5,158.0,14306.63
+85,Iran Khodro,Runna,crossover,gasoline,manual,black,2025,True,False,1.58,130.0,222.0,1350.0,4468,1797,1550,2653,4,5,142.0,13166.06
+86,Pars Khodro,Brilliance H320,hatchback,gasoline,automatic,green,2018,False,False,1.27,89.0,124.0,,4009,1680,1507,2540,4,5,86.0,8290.4
+87,Pars Khodro,Brilliance H320,pickup,gasoline,manual,white,2006,True,False,2.05,100.0,251.0,1449.0,4780,1865,1638,2610,4,5,195.0,5324.21
+88,Iran Khodro,Runna,hatchback,hybrid,automatic,green,2024,False,False,1.49,132.0,184.0,1035.0,4196,1742,1476,2474,3,5,127.0,12253.59
+89,Iran Khodro,Peugeot 206,sedan,gasoline,automatic,white,2005,False,False,1.81,98.0,164.0,1266.0,4940,1647,1588,2590,4,5,155.0,5005.29
+90,Iran Khodro,Dena Plus,sedan,gasoline,automatic,red,2006,False,False,2.06,115.0,202.0,1153.0,4489,1666,1527,2681,4,5,152.0,3513.17
+91,Iran Khodro,Samand,hatchback,gasoline,manual,red,2021,False,False,1.28,92.0,156.0,1258.0,4471,1665,1556,2535,4,5,164.0,7448.67
+92,Iran Khodro,Peugeot 206,crossover,gasoline,manual,green,2008,True,True,1.68,105.0,146.0,1448.0,4345,1708,1581,2656,4,5,215.0,8332.24
+93,Kerman Motor,JAC J4,suv,gasoline,manual,gray,2009,True,False,2.4,194.0,300.0,1653.0,4685,1818,1667,2562,4,4,206.0,7641.6
+94,Kerman Motor,JAC J4,sedan,gasoline,automatic,red,2020,False,False,1.91,158.0,162.0,1077.0,4457,1736,1505,2659,4,5,176.0,8498.16
+95,Iran Khodro,Runna,sedan,gasoline,,silver,2022,False,False,1.7,109.0,163.0,1222.0,4451,1836,1494,2563,3,5,136.0,7744.79
+96,Pars Khodro,Brilliance H230,pickup,gasoline,manual,black,2025,True,False,2.75,160.0,302.0,1461.0,4558,1763,1620,2788,3,4,161.0,11096.34
+97,Pars Khodro,Brilliance H230,crossover,gasoline,manual,green,2024,True,False,2.01,152.0,187.0,1503.0,4606,1763,1657,2619,4,5,160.0,11474.02
+98,Bahman,Dignity,pickup,gasoline,,white,2015,True,False,2.79,91.0,193.0,1236.0,4470,1750,1484,2571,3,6,146.0,10869.01
+99,SAIPA,Pride 111,hatchback,hybrid,manual,silver,2023,False,True,1.53,91.0,113.0,1140.0,3900,1695,1374,2474,4,5,114.0,10276.61
+100,SAIPA,Saina,crossover,gasoline,automatic,blue,2007,True,False,2.06,120.0,222.0,1348.0,4125,1728,1609,2643,4,6,151.0,8514.87
+101,Bahman,Dignity,pickup,hybrid,manual,red,2010,True,False,2.5,234.0,361.0,1290.0,4346,1889,1525,2544,4,5,137.0,11560.2
+102,Modiran (MVM/Chery),MVM 315,suv,gasoline,manual,white,2019,True,False,1.93,,215.0,1861.0,4615,1841,1576,2635,4,4,97.0,7594.49
+103,Modiran (MVM/Chery),Arrizo 5,crossover,gasoline,manual,white,2023,True,False,1.13,110.0,246.0,1343.0,4658,1779,1643,2537,4,5,180.0,9060.33
+104,Modiran (MVM/Chery),MVM 315,crossover,gasoline,automatic,green,2009,True,False,1.97,,161.0,1172.0,4417,1773,1517,2602,4,5,205.0,10050.62
+105,Iran Khodro,Peugeot 206,suv,gasoline,manual,black,2024,True,False,1.8,216.0,229.0,1638.0,4565,1737,1457,2636,3,5,132.0,15469.39
+106,SAIPA,Quik,pickup,gasoline,manual,green,2015,True,False,2.32,143.0,225.0,1589.0,4542,1909,1577,2730,4,5,158.0,8104.76
+107,Pars Khodro,Brilliance H320,hatchback,gasoline,manual,black,2013,False,True,1.58,93.0,167.0,1178.0,4139,1792,1557,2498,4,5,139.0,6069.63
+108,Bahman,FidiliTY,hatchback,hybrid,automatic,beige,2005,False,True,1.92,123.0,159.0,1305.0,3724,1579,1518,2524,4,4,230.0,6829.85
+109,Iran Khodro,Dena Plus,crossover,gasoline,automatic,white,2005,True,False,2.05,144.0,185.0,1291.0,3974,1768,1648,2490,4,5,162.0,5774.47
+110,Kerman Motor,JAC S3,crossover,gasoline,manual,,2020,True,False,1.17,155.0,226.0,1312.0,3904,1680,1679,2406,4,5,136.0,11731.66
+111,Kerman Motor,JAC S5,sedan,gasoline,manual,blue,2008,False,False,1.8,137.0,221.0,1220.0,4568,1641,1571,2527,4,5,168.0,3182.47
+112,Kerman Motor,JAC S3,pickup,hybrid,manual,beige,2005,True,False,2.59,182.0,205.0,,4713,1620,1523,2720,4,5,176.0,11463.74
+113,SAIPA,Tiba2,hatchback,hybrid,automatic,red,2010,False,True,1.73,172.0,,1054.0,4114,1726,1438,2458,5,5,192.0,38752.965000000004
+114,Kerman Motor,JAC J4,hatchback,gasoline,manual,white,2025,False,False,1.58,105.0,164.0,945.0,4103,1815,1498,2497,4,5,147.0,8527.76
+115,Iran Khodro,405 SLX,hatchback,hybrid,manual,red,2016,False,False,1.78,79.0,189.0,1107.0,4107,1632,1550,2595,5,4,174.0,8261.38
+116,Bahman,Dignity,sedan,gasoline,automatic,silver,2010,False,False,1.3,124.0,180.0,,4532,1747,1588,2666,2,5,99.0,6100.52
+117,Kerman Motor,JAC S3,sedan,gasoline,,beige,2011,False,False,1.72,152.0,140.0,1300.0,4335,1690,1589,2542,4,4,181.0,9415.48
+118,Iran Khodro,Peugeot 207,hatchback,hybrid,automatic,green,2021,False,False,1.56,128.0,126.0,1304.0,4001,1688,1441,2485,4,5,160.0,11366.42
+119,Kerman Motor,JAC S3,hatchback,electric,manual,black,2005,False,False,0.0,122.0,288.0,1003.0,4239,1782,1419,2654,5,5,,
+120,SAIPA,Tiba,sedan,hybrid,manual,blue,2017,False,False,1.65,126.0,199.0,1533.0,4533,1675,1549,2644,4,5,127.0,8066.31
